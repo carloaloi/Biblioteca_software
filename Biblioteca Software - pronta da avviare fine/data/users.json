@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "name": "Amministratore",
+    "email": "admin@biblioteca.local",
+    "passwordHash": "5J52fjpT8dI761Vh3luogvKb2JSVKsG5mGTjLr/UBaw\u003d",
+    "passwordSalt": "Jhyj0IGtaG02U5n1ZXLcXQ\u003d\u003d",
+    "role": "ADMIN",
+    "uploadRequest": "APPROVED",
+    "createdAt": 1795702934288
+  }
+]

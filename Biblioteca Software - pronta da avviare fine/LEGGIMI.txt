@@ -1,0 +1,11 @@
+BIBLIOTECA SOFTWARE - COME AVVIARLA
+
+1) Installa Java (una volta sola): https://adoptium.net  -> scarica "Temurin 21" e installalo.
+2) Doppio clic su:
+     - Mac:     avvia-mac.command   (la prima volta: tasto destro > Apri > Apri)
+     - Windows: avvia-windows.bat
+3) Si apre il browser su http://localhost:8000
+   Accesso amministratore:  admin@biblioteca.local  /  admin12345
+4) Per spegnere: chiudi la finestra nera del terminale.
+
+I dati (utenti e file caricati) vengono salvati nella cartella "data" accanto a questi file.
